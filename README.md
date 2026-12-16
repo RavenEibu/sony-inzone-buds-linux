@@ -1,3 +1,14 @@
+<p align="center">
+  <img src=".github/banner.svg" width="100%" alt="Sony INZONE Buds for Linux: PipeWire integration and GTK4 Game/Chat mixer">
+</p>
+
+<p align="center">
+  <a href="https://raveneibu.github.io/"><img src="https://img.shields.io/badge/SIG--02-Audio_%26_MIDI-FFB000?style=flat-square&labelColor=0D1117" alt="SIG-02"></a>
+  <img src="https://img.shields.io/badge/platform-Linux-2A313C?style=flat-square&labelColor=0D1117" alt="Platform">
+  <img src="https://img.shields.io/badge/stack-Python_%C2%B7_GTK4_%C2%B7_PipeWire-2A313C?style=flat-square&labelColor=0D1117" alt="Stack">
+  <img src="https://img.shields.io/github/license/RavenEibu/sony-inzone-buds-linux?style=flat-square&labelColor=0D1117&color=2A313C" alt="License">
+</p>
+
 # Sony INZONE Buds for Linux
 
 [![CI](https://github.com/RavenEibu/sony-inzone-buds-linux/actions/workflows/ci.yml/badge.svg)](https://github.com/RavenEibu/sony-inzone-buds-linux/actions/workflows/ci.yml)
@@ -283,3 +294,7 @@ include personal data, account tokens or copyrighted Sony software.
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+---
+
+Part of **[The Bench by @RavenEibu](https://raveneibu.github.io/)** · Support open-source work via **[Ko-fi](https://ko-fi.com/raveneibu)** (USD) or **[Cafecito](https://cafecito.app/raveneibu)** (AR).
