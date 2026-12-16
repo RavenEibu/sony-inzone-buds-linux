@@ -1,5 +1,11 @@
 <p align="center">
-  <img src=".github/banner.svg" width="100%" alt="Sony INZONE Buds for Linux: PipeWire integration and GTK4 Game/Chat mixer">
+  <a href="https://raveneibu.github.io/#project-sony-inzone-buds-linux">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset=".github/banner-dark.png">
+      <source media="(prefers-color-scheme: light)" srcset=".github/banner-light.png">
+      <img src=".github/banner-dark.png" width="100%" alt="Sony INZONE Buds for Linux: PipeWire integration and GTK4 Game/Chat mixer">
+    </picture>
+  </a>
 </p>
 
 <p align="center">
@@ -297,4 +303,4 @@ MIT. See [LICENSE](LICENSE).
 
 ---
 
-Part of **[The Bench by @RavenEibu](https://raveneibu.github.io/)** · Support open-source work via **[Ko-fi](https://ko-fi.com/raveneibu)** (USD) or **[Cafecito](https://cafecito.app/raveneibu)** (AR).
+Built by **Agustín Arce Martínez** (`@RavenEibu`) · **[Portfolio & CV](https://raveneibu.github.io/)** · Support via **[Ko-fi](https://ko-fi.com/raveneibu)** (USD) or **[Cafecito](https://cafecito.app/raveneibu)** (ARS).
