@@ -1,10 +1,6 @@
 <p align="center">
   <a href="https://raveneibu.github.io/#project-sony-inzone-buds-linux">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset=".github/banner-dark.png">
-      <source media="(prefers-color-scheme: light)" srcset=".github/banner-light.png">
-      <img src=".github/banner-dark.png" width="100%" alt="Sony INZONE Buds for Linux: PipeWire integration and GTK4 Game/Chat mixer">
-    </picture>
+    <img src=".github/banner.png" width="100%" alt="Sony INZONE Buds for Linux: game, chat and microphone as separate devices">
   </a>
 </p>
 
